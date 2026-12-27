@@ -1,12 +1,19 @@
 # sanskrit-asr-server
 
-> Local Sanskrit voice dictation (Su-śrotā & Swanada) for macOS — VoiceInk bridge with Nix-Darwin & Homebrew
+> Local Sanskrit voice dictation (Su-śrotā & Swanada) for **macOS, Windows & Linux** — VoiceInk, OpenWhispr & custom OpenAI-compatible bridge
 
 A free, offline, privacy-first **local speech-to-text server** that lets you dictate **Sanskrit (Devanāgarī)** directly into **VoiceInk** (or any OpenAI-compatible dictation app) on your Mac—no audio leaves your computer.
 
 Supports two specialized Sanskrit models:
 - **Su-śrotā ONNX** (`gnumanth/sushrota-sanskrit-asr-onnx`, ~178 MB) — built for **śāstric prose, ślokas, and recitational Sanskrit**.
 - **Swanada** (`gnumanth/swanada`) — built for **Classical Sanskrit + Indian English** code-switching and 10 Indic languages.
+
+---
+
+## Pick Your Operating System
+- **macOS:** Follow the steps below (Homebrew, `uv`, or `nix-darwin` + **VoiceInk**).
+- **Windows (10 / 11):** Go directly to **[docs/windows-setup.md](docs/windows-setup.md)**.
+- **Linux:** Go directly to **[docs/linux-setup.md](docs/linux-setup.md)**.
 
 ---
 
@@ -99,6 +106,8 @@ You should see:
 - **[docs/voiceink-install.md](docs/voiceink-install.md)** — Build and install **VoiceInk** free from source on Apple Silicon (no Homebrew required).
 - **[docs/voiceink-sushrota-setup.md](docs/voiceink-sushrota-setup.md)** — Click-by-click **VoiceInk** setup for **Custom Transcription**, **`Sanskrit / Śāstra` Mode**, optional local **Ollama** post-processing, and cleanup prompt templates.
 - **[docs/sushrota-nix-darwin.md](docs/sushrota-nix-darwin.md)** — `nix-darwin` LaunchAgent module, build fixes, health checks, logs, and running Swanada side-by-side.
+- **[docs/windows-setup.md](docs/windows-setup.md)** — Step-by-step **Windows** PowerShell setup (`uv`, OpenWhispr/SpeakoFlow, Startup folder).
+- **[docs/linux-setup.md](docs/linux-setup.md)** — Step-by-step **Linux** setup (`uv`, OpenWhispr/HyperWhisper/SpeakoFlow, `systemd --user`).
 - **[docs/sanskrit-models.md](docs/sanskrit-models.md)** — Comparison of Su-śrotā, Swanada, IndicConformer, IndicWhisper, Whisper Large v3 / Turbo, and Parakeet TDT (and why Ollama cannot run ASR models directly).
 
 ---
